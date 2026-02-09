@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="NetNetworkUdpChatSocketProject/NetNetworkUdpChatSocketProject.csproj" />
+  <Project Path="NetNetworkUdpChatUdpClientProject/NetNetworkUdpChatUdpClientProject.csproj" />
+  <Project Path="NetNetworkUdpClientClientProject/NetNetworkUdpClientClientProject.csproj" />
+  <Project Path="NetNetworkUdpClientMulticastGroupProject/NetNetworkUdpClientMulticastGroupProject.csproj" />
+  <Project Path="NetNetworkUdpClientServerProject/NetNetworkUdpClientServerProject.csproj" />
+  <Project Path="NetNetworkUdpSocketClientProject/NetNetworkUdpSocketClientProject.csproj" />
+  <Project Path="NetNetworkUdpSocketServerProject/NetNetworkUdpSocketServerProject.csproj" />
+</Solution>
